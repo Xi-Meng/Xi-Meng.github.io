@@ -66,4 +66,4 @@ If you are interested in discussing with me, welcome and feel free to drop me an
 - Outstanding Graduate, Distinguished Student, Outstanding Student, and Outstanding Student Cadre of Chongqing University, 2020 - 2023
 - National Inspirational Scholarship in Chongqing University, 2021.
 - National Scholarship in Chongqing University, 2020
-- Comprehensive Scholarship of Chongqing University (6-time), 2019 - 2022.
+- Comprehensive Scholarship of Chongqing University (4-time), 2019 - 2022.
